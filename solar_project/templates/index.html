@@ -1,0 +1,219 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dalaudi</title>
+    <meta name="title" content="Dalaudi — პროგრამული უზრუნველყოფა და მონაცემთა ანალიზი" />
+    <meta name="description"
+        content="პროგრამის ინსტალაცია, ოპერაციების შესწავლა, მონაცემთა ანალიზი და ტექნიკური დავალებების გადანაწილება." />
+    <meta name="keywords"
+        content="პროგრამის ინსტალაცია, ოპერაციების შესწავლა, მონაცემთა ანალიზი, ტექნიკური დავალებების გადანაწილება" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dalaudi.ge/" />
+    <meta property="og:title" content="Dalaudi — პროგრამული უზრუნველყოფა და მონაცემთა ანალიზი" />
+    <meta property="og:description"
+        content="პროგრამის ინსტალაცია, ოპერაციების შესწავლა, მონაცემთა ანალიზი და ტექნიკური დავალებების გადანაწილება." />
+    <meta property="og:image" content="https://mind1a.github.io/dalaudi_client/metaBg.png?v=1" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://dalaudi.ge/" />
+    <meta property="twitter:title" content="Dalaudi — პროგრამული უზრუნველყოფა და მონაცემთა ანალიზი" />
+    <meta property="twitter:description"
+        content="პროგრამის ინსტალაცია, ოპერაციების შესწავლა, მონაცემთა ანალიზი და ტექნიკური დავალებების გადანაწილება." />
+    <meta property="twitter:image" content="https://mind1a.github.io/dalaudi_client/metaBg.png?v=1" />
+    <!-- favicon -->
+    <link rel="icon" type="image/svg+xml" href="public/favicons/favicon.svg" />
+    <link rel="icon" type="image/png" href="public/favicons/favicon-48x48.png" />
+
+    <link rel="stylesheet" href="styles/global.css" />
+    <link rel="stylesheet" href="{% static 'css/mainPages.css' %}" />
+    <script src="scripts/global.js" defer></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header header-limiter">
+        <div class="header-content">
+            <div class="logo-container">
+                <a href="./index.html" id="logo" class="logo">
+                    <img class="menu-img" src="public/vectors/logo.svg" alt="Dalaudi" />
+                </a>
+            </div>
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <div class="nav-menu-child">
+                    <a href="detailPages/detailFinancialHome.html" class="nav-link">საგადასახადო და ფინანსური
+                        ინფორმაცია</a>
+                    <div class="nav-separator">
+                        <span class="separator-blue"></span>
+                        <span class="separator-hover-blue"></span>
+                    </div>
+                    <a href="detailPages/detailAccounting.html" class="nav-link">ბუღალტერია</a>
+                    <div class="nav-separator">
+                        <span class="separator-blue"></span>
+                        <span class="separator-hover-blue"></span>
+                    </div>
+                    <a href="detailPages/detailAnalytics.html" class="nav-link">კვლევები და გეგმები</a>
+                    <div class="nav-separator">
+                        <span class="separator-blue"></span>
+                        <span class="separator-hover-blue"></span>
+                    </div>
+                    <a href="newsPages/news.html" class="nav-link">სიახლეები</a>
+                    <div class="nav-separator">
+                        <span class="separator-blue"></span>
+                        <span class="separator-hover-blue"></span>
+                    </div>
+                    <a href="detailPages/detailAboutUs.html" class="nav-link">ჩვენ შესახებ</a>
+                    <div class="nav-separator">
+                        <span class="separator-blue"></span>
+                        <span class="separator-hover-blue"></span>
+                    </div>
+                    <a href="detailPages/detailContactUs.html" class="nav-link">საკონტაქტო</a>
+                </div>
+            </nav>
+
+            <!-- Right Section -->
+            <div class="right-section">
+                <div class="menu-btns">
+                    <div class="menu-btns-container">
+                        <span class="menu-text">მენიუ</span>
+                        <button class="burger-menu" id="burger-menu" aria-label="Toggle navigation menu">
+                            <span class="top"></span>
+                            <span class="bottom"></span>
+                        </button>
+                    </div>
+
+                    <!-- Language swap button -->
+                    <button class="lang-btn" aria-label="Switch Language">ქარ</button>
+                    <button class="profile-icon" id="show-sign-modal">
+                        <img src="public/vectors/userLogo.svg" alt="userLogo" />
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Log In Popup -->
+    <dialog id="sign-dialog" class="popup-sign">
+        <div class="popup-header-sign">
+            <button id="close-sign-dialog" class="close-btn-sign">
+                <img src="public/vectors/closeModal.svg" alt="x" />
+            </button>
+        </div>
+        <div class="popup-title-container-sign">
+            <div class="popup-title-sign">
+                <p class="popup-title-text-sign">
+                    <span class="sign-in active">შესვლა</span><span class="sign-splitter active"> / </span><span
+                        class="sign-up">რეგისტრაცია</span>
+                </p>
+            </div>
+        </div>
+        <div id="sign-in-content" class="sign-in-content">
+            <h2>შესვლა</h2>
+            <p>შედით თქვენს ანგარიშზე</p>
+            <form id="sign-in-form" action="index.html" method="GET">
+                <div class="input-group-sign">
+                    <img src="public/vectors/email.svg" alt="email" class="input-mail-img" />
+                    <input type="email" id="email" placeholder="ელფოსტა*" required autocomplete="username" />
+                    <div class="error" id="emailError"></div>
+                </div>
+                <!--  -->
+                <div class="input-group-sign">
+                    <img src="public/vectors/password.svg" alt="password" class="input-password-img" />
+                    <input type="password" id="password" placeholder="პაროლი*" autocomplete="current-password"
+                        required />
+                    <button class="input-eye-img-sign">
+                        <img src="public/vectors/eye.svg" alt="eye" />
+                        <div class="eye-line active"></div>
+                    </button>
+                    <div class="error" id="passwordError"></div>
+                </div>
+                <a href="#" class="forgot-password-sign">პაროლის აღდგენა</a>
+                <button type="submit" class="login-btn">შესვლა</button>
+            </form>
+        </div>
+    </dialog>
+
+    <!-- Main Content -->
+    <main class="global-main-style">
+        <section class="main-container navigation-bullets container">
+            <img class="hero-bg-image" src="public/images/mainBg.webp" alt="backgroundImg" />
+            <div class="home-container">
+                <div class="home-content">
+                    <h2>ჩვენ შესახებ</h2>
+                    <p>
+                        ცნობილი ფაქტია, რომ გვერდის წაკითხვად შიგთავსს შეუძლია მკითხველის
+                        ყურადღება მიიზიდოს.
+                    </p>
+                    <div class="home-button-container main-page-button-margin">
+                        <a href="detailPages/detailContactUs.html" class="see-more-button">
+                            <span class="see-more-text">იხილეთ მეტი</span>
+                            <div class="see-more-icon">
+                                <img src="public/vectors/linkArrow.svg" alt="arrow" />
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <!-- ! dot Navigation/Pagination container -->
+                <div class="pagination-container">
+                    <img src="public/vectors/paginationBg.svg" alt="bg-gradient" />
+                    <div class="pagination-main">
+                        <ul class="pagination-dots">
+                            <li>
+                                <a href="#" class="nav-dots active" aria-label="Current page"></a>
+                            </li>
+                            <li>
+                                <a href="mainPages/financialHome.html" class="nav-dots"
+                                    aria-label="Go to Financial Home"></a>
+                            </li>
+                            <li>
+                                <a href="./mainPages/accounting.html" class="nav-dots"
+                                    aria-label="Go to Accounting"></a>
+                            </li>
+                            <li>
+                                <a href="./mainPages/analytics.html" class="nav-dots" aria-label="Go to Analytics"></a>
+                            </li>
+                            <li>
+                                <a href="./mainPages/contact.html" class="nav-dots" aria-label="Go to Contact"></a>
+                            </li>
+                        </ul>
+
+                        <div class="pagination-circle">
+                            <div></div>
+                        </div>
+                        <span class="pagination-count">01</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <img class="footer-logo" src="public/vectors/logo2.svg" alt="logo" />
+            <div class="footer-contacts">
+                <a href="tel:+995599354005" class="contact-btn">მობილური / ტელეფონი</a>
+                <a href="mailto:info@dalaudi.ge" class="contact-btn">მეილი</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-link"><img src="public/vectors/facebook.svg" alt="" class="footer-fb-img" />
+                    <span>Facebook</span>
+                </a>
+                <a href="#" class="social-link"><img src="public/vectors/twitter.svg" alt="" class="footer-tw-img" />
+                    <span>Twitter</span></a>
+                <a href="#" class="social-link linkdin"><img src="public/vectors/linkedIn.svg" alt=""
+                        class="footer-ln-img" /><span>LinkedIn</span></a>
+            </div>
+            <a href="#" class="back-to-top">
+                <img src="public/vectors/topArrow.svg" alt="arrow" />
+            </a>
+        </div>
+    </footer>
+</body>
+
+</html>

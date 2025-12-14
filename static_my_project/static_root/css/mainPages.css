@@ -1,0 +1,494 @@
+/* ! dot Navigation/Pagination container */
+.navigation-bullets {
+  position: relative;
+}
+
+.pagination-container {
+  display: flex;
+  align-items: flex-end;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.pagination-container img {
+  width: 26.188rem;
+  height: 14.688rem;
+}
+
+.pagination-container .pagination-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  width: 11.375rem;
+  height: 11.375rem;
+  padding: 1.5625rem;
+  background-color: var(--color-pagination-bg);
+  border-radius: 3.1875rem;
+  flex-direction: column;
+  bottom: 56%;
+  left: 20%;
+}
+
+/* five pagination dot */
+.pagination-main .pagination-dots {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 1.875rem;
+}
+.pagination-main .pagination-dots li {
+  display: flex;
+}
+.pagination-main .pagination-dots .nav-dots {
+  width: 0.9375rem;
+  height: 0.9375rem;
+  border: 0.125rem solid var(--color-pagination-border);
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+.pagination-main .pagination-dots li:nth-child(2),
+.pagination-main .pagination-dots li:nth-child(4) {
+  align-self: flex-end;
+}
+
+.pagination-main .pagination-dots .nav-dots.active {
+  background-color: var(--color-pagination-active);
+  border: none;
+}
+
+.pagination-main .pagination-circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 2.3125rem;
+  height: 2.3125rem;
+  margin: 0.625rem 0 1rem;
+  border-radius: 50%;
+  border: 0.125rem solid var(--color-pagination-border);
+  background-color: var(--color-white);
+}
+
+.pagination-main .pagination-circle div {
+  width: 0.5625rem;
+  height: 0.5625rem;
+  background-color: var(--color-pagination-border);
+  border-radius: 50%;
+}
+
+/* pagination count */
+.pagination-main .pagination-count {
+  font-size: 1.5rem;
+  line-height: 1.8125rem;
+  color: var(--color-white);
+  font-family: "futura-medium", sans-serif;
+  font-weight: bold;
+}
+/* ! dot Navigation/Pagination container End*/
+
+/*! Index.html Home Page Start */
+main .hero-bg-image {
+  width: 52.3125rem;
+  min-height: 22.563rem;
+}
+
+.main-container h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--color-dark-blue);
+  margin-bottom: 1.75rem;
+}
+
+.main-container p {
+  font-size: 0.875rem;
+  color: var(--color-gray);
+  margin-bottom: 3.75rem;
+  max-width: 70ch;
+  font-family: "noto-sans", sans-serif;
+}
+
+.home-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.home-content .home-content {
+  flex: 1;
+}
+
+/* shared button */
+.home-button-container .see-more-button {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 9.375rem;
+  height: 1.875rem;
+  border: 0.125rem solid var(--color-pagination-border);
+  text-decoration: none;
+  color: var(--color-pagination-active);
+  transition: background-color 0.3s, color 0.3s;
+  background-color: var(--color-white);
+}
+
+.see-more-button span {
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+}
+
+.see-more-icon {
+  position: absolute;
+  top: -1.96875rem;
+  right: -0.125rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 4.6875rem;
+  height: 1.875rem;
+  background-color: var(--color-blue);
+  border: 0.125rem solid var(--color-blue);
+}
+
+.see-more-icon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.home-button-container .see-more-button:hover {
+  background-color: var(--color-hover-blue);
+  color: var(--color-white);
+}
+/*! Index.html Home Page End */
+
+/*! FinancialHome Main Page Start */
+.finance-container {
+  display: flex;
+  flex-direction: column;
+}
+
+/* left side */
+.finance-text {
+  display: flex;
+  flex-direction: column;
+}
+.finance-text h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--color-dark-blue);
+}
+
+.finance-text p {
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: var(--color-pagination-active);
+  margin: 17px 0 36px;
+}
+.analytics-text p {
+  margin: 17px 0 35px;
+}
+
+/* right side */
+.finance-content-container {
+  display: flex;
+  gap: 1.938rem;
+}
+
+.finance-bg-image {
+  display: flex;
+  object-fit: cover;
+  min-width: 528px;
+  height: 529px;
+}
+
+.finance-right-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.finance-bottom-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.finance-content-links {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.finance-content-links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 22.5px;
+  margin-bottom: 88px;
+}
+
+.finance-content-links ul li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.finance-link {
+  position: relative;
+  /* want border radius only left side 50% */
+}
+.finance-link span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 2px;
+  width: 156px;
+  height: 23.02px;
+  background-color: var(--color-white);
+  color: var(--color-pagination-active);
+
+  font-size: 0.75rem;
+  font-family: "pantonmtav3-bold", sans-serif;
+  position: absolute;
+  top: 0;
+  left: 10px;
+  z-index: 1;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  text-align: center;
+  letter-spacing: 2px;
+  box-shadow: 0px 3px 6px rgba(44, 111, 240, 0.5);
+}
+
+.finance-content-links ul li .link-description {
+  font-family: "noto-sans", sans-serif;
+  color: var(--color-dark-blue);
+}
+
+.finance-more-icon {
+  width: 23.02px;
+  height: 23.02px;
+  border-radius: 50%;
+  background-color: var(--color-pagination-active);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 999;
+}
+.finance-more-icon img {
+  width: 11.55px;
+  height: 6.76px;
+}
+
+.finance-link span {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+/* Show it on hover */
+.finance-link:hover span {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* See more Btn */
+.home-button-container .see-more-button {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 9.375rem;
+  height: 1.875rem;
+  border: 0.125rem solid var(--color-pagination-border);
+  text-decoration: none;
+  color: var(--color-pagination-active);
+  transition: background-color 0.3s, color 0.3s;
+  background-color: var(--color-white);
+}
+
+.see-more-button span {
+  font-size: 0.75rem;
+}
+
+.see-more-icon {
+  position: absolute;
+  top: -1.96875rem;
+  right: -0.125rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 4.6875rem;
+  height: 1.875rem;
+  background-color: var(--color-blue);
+  border: 0.125rem solid var(--color-blue);
+}
+
+.see-more-icon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.home-button-container .see-more-button:hover {
+  background-color: var(--color-hover-blue);
+  color: var(--color-white);
+}
+
+.finance-bottom-navigation {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+/*! FinancialHome Main Page end */
+
+/*! Accounting Page Start */
+.home-button-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-page-button-margin {
+  margin-top: 60px;
+}
+.accounting-page-button-margin {
+  margin-top: 78px;
+}
+
+.accounting-bottom-navigation {
+  display: flex;
+  justify-content: space-between;
+}
+
+.pagination.active {
+  background-color: var(--color-light-gray-2);
+  color: var(--color-black);
+}
+
+.accounting-content-links {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  height: 100%;
+}
+
+.accounting-content-links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 22.5px;
+}
+
+.accounting-content-links ul li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.accounting-content-links ul li .link-description {
+  font-family: "noto-sans", sans-serif;
+  color: var(--color-dark-blue);
+}
+
+/*! Accounting Page end */
+
+/*! Analytics Page start */
+.analytics-content-links {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.analytics-content-links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 22.5px;
+  margin-bottom: 88px;
+}
+
+.analytics-content-links ul li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.analytics-content-links ul li .link-description {
+  font-family: "noto-sans", sans-serif;
+  color: var(--color-dark-blue);
+}
+
+/*! Analytics Page end*/
+
+/*! Contact Page start  */
+
+.contact-container {
+  display: flex;
+  gap: 85px;
+  min-height: 636px;
+}
+
+.contact-page-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-dark-blue);
+  margin-bottom: 60px;
+}
+
+.contact-info-main {
+  margin-bottom: 75px;
+  color: var(--color-dark-blue);
+}
+
+.contact-info ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-info ul li span,
+.contact-info .contact-info-main li a {
+  text-decoration: none;
+  color: var(--color-dark-blue);
+  font-family: "noto-sans", sans-serif;
+  font-size: 14px;
+}
+
+.contact-info-additional li a {
+  color: var(--color-pagination-active);
+
+  font-family: "noto-sans", sans-serif;
+  font-size: 14px;
+}
+/*  */
+.contact-social {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  margin-top: 70px;
+}
+
+.contact-social span {
+  min-width: 15px;
+}
+.contact-social a {
+  display: flex;
+  gap: 26px;
+  color: var(--color-pagination-active);
+
+  text-decoration: underline;
+}
+.contact-social a span {
+  font-size: 14px;
+  font-family: "noto-sans", sans-serif;
+}
+.contact-map {
+  width: 588px;
+  height: 469px;
+  object-fit: contain;
+}
+
+/*! Contact Page end  */
